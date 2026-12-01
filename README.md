@@ -1,5 +1,7 @@
 # Obsidian AI Tools
 
+- [ContinueWith](https://continuewith.ai) - Let visitors continue any website page inside ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, and other AI assistants in one click.
+
 ![alt text](images/sloth-and-android-server-room.webp)
 
 **Write-up:** [Obsidian AI plugins, sorted: a categorised list of 86 LLM plugins](https://blog.danielrosehill.com/posts/obsidian-ai-plugins-curated-list-52rdko/)
