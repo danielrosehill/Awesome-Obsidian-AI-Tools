@@ -159,6 +159,7 @@ Obsidian plugin for Vector Search
 *Updated: 2025-12-12*
 
 ---
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 #### Insighta
 
 [![GitHub stars](https://img.shields.io/github/stars/HongjianTang/obsidian-insighta?style=flat-square)](https://github.com/HongjianTang/obsidian-insighta)
