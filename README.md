@@ -22,6 +22,7 @@ Browse the official [Obsidian Plugins page](https://obsidian.md/plugins) or use 
 - [Search for 'Ollama'](https://obsidian.md/plugins?search=ollama)
 
 ---
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, track keyword rankings, and uncover competitor content gaps.
 
 ## Quick Stats
 
